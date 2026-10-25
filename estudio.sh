@@ -27,6 +27,7 @@ if [ "$MATERIA" = "analisis-2" ]; then
     tmux send-keys -t $SESSION_NAME:1 "z analisis-2; nvim ." Enter
     i3-msg "workspace 1; exec $BROWSER_PATH ~/colegio/facu-1ro/analisis-2/james-stewart-una-variable.pdf"
     sleep 1
+    i3-msg "workspace 1; exec $BROWSER_PATH ~/colegio/facu-1ro/analisis-2/james-stewart-varias-variables.pdf"
     i3-msg "workspace 1; exec $BROWSER_PATH https://www.geogebra.org/graphing"
 fi
 

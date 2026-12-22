@@ -56,11 +56,13 @@ if [ $MATERIA = "algos-1" ]; then
     sleep 5
 fi
 
+# Conservar el orden acá porque sino se inicia el tmux y nunca llega a la parte del script que inicia el Obsidian
 i3-msg "workspace 2; exec --no-startup-id /usr/bin/obsidian"
 sleep 5
+
+sleep 1
 tmux new-window -t $SESSION_NAME -n "syncthing"
 tmux send-keys -t $SESSION_NAME:2 "syncthing" Enter
-
-tmux attach -t $SESSION_NAME
+tmux attach-session -t $SESSION_NAME
 
 exit

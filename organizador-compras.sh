@@ -1,6 +1,10 @@
 #!/usr/bin/env bash
+BROWSER="/home/nico/binaries/zen/zen-bin"
 
 i3-msg "workspace 1; exec --no-startup-id $BROWSER"
+sleep 2
+
+i3-msg "workspace 4; exec /usr/bin/obsidian"
 sleep 2
 
 SESSION_NAME="organizador-compras"
